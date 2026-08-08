@@ -1,13 +1,13 @@
 # Sioyek extension for Obsidian
 
 ## Description
-This script exports the selected text to under the cursor in [sioyek]() to a markdown file along with the page number and optional comment.
+This script exports the selected text to under the cursor in [sioyek](https://sioyek.info/) to a markdown file along with the page number and optional comment.
 Your obsidian vault path should be specified in the `obsidian_dir` variable in the python file.
 The default name of the markdown file is the same as the document.
 
 ## Dependencies
-- [Python]()
-- [Sioyek]()
+- [Python](https://www.python.org/downloads/)
+- [Sioyek](https://sioyek.info/)
 
 ## Installation
 Install dependencies
